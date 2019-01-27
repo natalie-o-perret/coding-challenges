@@ -5,7 +5,6 @@ Using only NUnit's `Assert.AreEqual` method, write tests for the `Account` class
 - The `Deposit` and `Withdraw` methods will deposit or withdraw the correct amount, respectively.
 - The `Withdraw` and `Deposit` methods return the correct results.
 
-
 ``` csharp
 public class Account
 {
