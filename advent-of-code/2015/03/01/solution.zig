@@ -1,7 +1,7 @@
 const std = @import("std");
 
 fn countHouses(directions: []const u8) !u32 {
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
+    var gpa: std.heap.DebugAllocator(.{}) = .init;
     defer _ = gpa.deinit();
     const allocator = gpa.allocator();
 
@@ -26,17 +26,16 @@ fn countHouses(directions: []const u8) !u32 {
     return visited.count();
 }
 
-pub fn main() !void {
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    defer _ = gpa.deinit();
+pub fn main(init: std.process.Init) !void {
+    const allocator = init.gpa;
 
     // Test cases with assertions
     std.debug.assert(try countHouses(">") == 2);
     std.debug.assert(try countHouses("^>v<") == 4);
     std.debug.assert(try countHouses("^v^v^v^v^v") == 2);
 
-    const input = try std.fs.cwd().readFileAlloc(gpa.allocator(), "../input.txt", 1024 * 1024);
-    defer gpa.allocator().free(input);
+    const input = try std.Io.Dir.cwd().readFileAlloc(init.io, "../input.txt", allocator, .limited(1024 * 1024));
+    defer allocator.free(input);
     const directions = std.mem.trim(u8, input, &std.ascii.whitespace);
 
     const result = try countHouses(directions);

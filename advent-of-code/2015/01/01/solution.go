@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"strings"
 )
 
 func calculateFloor(source string) int {
@@ -15,13 +16,17 @@ func calculateFloor(source string) int {
 			floor++
 		case ')':
 			floor--
+		default:
+			panic(fmt.Sprintf("invalid instruction %q", char))
 		}
 	}
 	return floor
 }
 
 func main() {
-	// Test cases with assertions
+	if calculateFloor("") != 0 {
+		panic("Test failed: empty input")
+	}
 	if calculateFloor("(())") != 0 {
 		panic("Test failed: (())")
 	}
@@ -50,10 +55,15 @@ func main() {
 		panic("Test failed: )())())")
 	}
 
-	// Calculate and print the answer
-	_, filename, _, _ := runtime.Caller(0)
+	_, filename, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("cannot locate solution.go")
+	}
 	scriptDir := filepath.Dir(filename)
 	inputPath := filepath.Join(scriptDir, "..", "input.txt")
-	input, _ := os.ReadFile(inputPath)
-	fmt.Printf("Go: %d\n", calculateFloor(string(input)))
+	input, err := os.ReadFile(inputPath)
+	if err != nil {
+		panic(err)
+	}
+	fmt.Printf("Go: %d\n", calculateFloor(strings.TrimSpace(string(input))))
 }

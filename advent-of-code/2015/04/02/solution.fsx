@@ -4,6 +4,7 @@ open System.Text
 
 let findAdventCoin (secretKey: string) =
     use md5 = MD5.Create()
+
     let rec loop n =
         let text = secretKey + string n
         let hash = md5.ComputeHash(Encoding.UTF8.GetBytes(text))
@@ -12,6 +13,7 @@ let findAdventCoin (secretKey: string) =
             n
         else
             loop (n + 1)
+
     loop 1
 
 // Test cases - skipped for Part 2 (would take too long)

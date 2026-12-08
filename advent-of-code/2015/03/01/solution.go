@@ -8,31 +8,37 @@ import (
 	"strings"
 )
 
+type point struct {
+	x, y int
+}
+
 func countHouses(directions string) int {
-	x, y := 0, 0
-	visited := make(map[string]bool)
-	visited["0,0"] = true
+	position := point{}
+	visited := map[point]bool{position: true}
 
 	for _, char := range directions {
 		switch char {
 		case '^':
-			y++
+			position.y++
 		case 'v':
-			y--
+			position.y--
 		case '>':
-			x++
+			position.x++
 		case '<':
-			x--
+			position.x--
+		default:
+			panic(fmt.Sprintf("invalid direction %q", char))
 		}
-		key := fmt.Sprintf("%d,%d", x, y)
-		visited[key] = true
+		visited[position] = true
 	}
 
 	return len(visited)
 }
 
 func main() {
-	// Test cases with assertions
+	if countHouses("") != 1 {
+		panic("Test failed: starting house")
+	}
 	if countHouses(">") != 2 {
 		panic("Test failed: countHouses(\">\") != 2")
 	}
@@ -43,8 +49,10 @@ func main() {
 		panic("Test failed: countHouses(\"^v^v^v^v^v\") != 2")
 	}
 
-	// Read input and calculate result
-	_, filename, _, _ := runtime.Caller(0)
+	_, filename, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("cannot locate solution.go")
+	}
 	dir := filepath.Dir(filename)
 	inputPath := filepath.Join(dir, "..", "input.txt")
 	content, err := os.ReadFile(inputPath)

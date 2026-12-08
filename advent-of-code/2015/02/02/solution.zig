@@ -23,16 +23,15 @@ fn calculateRibbon(dimensions: []const u8) !u32 {
     return perimeter + volume;
 }
 
-pub fn main() !void {
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    defer _ = gpa.deinit();
+pub fn main(init: std.process.Init) !void {
+    const allocator = init.gpa;
 
     // Test cases with assertions
     std.debug.assert(try calculateRibbon("2x3x4") == 34);
     std.debug.assert(try calculateRibbon("1x1x10") == 14);
 
-    const input = try std.fs.cwd().readFileAlloc(gpa.allocator(), "../input.txt", 1024 * 1024);
-    defer gpa.allocator().free(input);
+    const input = try std.Io.Dir.cwd().readFileAlloc(init.io, "../input.txt", allocator, .limited(1024 * 1024));
+    defer allocator.free(input);
 
     var total: u32 = 0;
     var lines = std.mem.splitScalar(u8, input, '\n');

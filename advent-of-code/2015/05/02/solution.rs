@@ -1,22 +1,12 @@
 use std::fs;
 
 fn is_nice(s: &str) -> bool {
-    // Check for a pair that appears at least twice without overlapping
-    let has_pair = (0..s.len()-1).any(|i| {
-        let pair = &s[i..i+2];
-        s[i+2..].contains(pair)
-    });
-    
-    if !has_pair {
-        return false;
-    }
-
-    // Check for a letter that repeats with exactly one letter between
-    let has_repeat = (0..s.len()-2).any(|i| {
-        s.as_bytes()[i] == s.as_bytes()[i+2]
-    });
-
-    has_repeat
+    let bytes = s.as_bytes();
+    let has_pair = bytes
+        .windows(2)
+        .enumerate()
+        .any(|(i, pair)| bytes[i + 2..].windows(2).any(|candidate| candidate == pair));
+    has_pair && bytes.windows(3).any(|window| window[0] == window[2])
 }
 
 fn main() {
@@ -25,11 +15,15 @@ fn main() {
     assert_eq!(is_nice("xxyxx"), true);
     assert_eq!(is_nice("uurcxstgmygtbstg"), false);
     assert_eq!(is_nice("ieodomkazucvgmuy"), false);
+    assert!(!is_nice(""));
+    assert!(!is_nice("a"));
+    assert!(!is_nice("aa"));
+    assert!(!is_nice("aaa"));
+    assert!(is_nice("aaaa"));
 
     // Read input and calculate result
-    let content = fs::read_to_string("../input.txt")
-        .expect("Failed to read input file");
-    
+    let content = fs::read_to_string("../input.txt").expect("Failed to read input file");
+
     let count = content.lines().filter(|&s| is_nice(s)).count();
     println!("Rust: {}", count);
 }

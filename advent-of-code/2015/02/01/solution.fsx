@@ -20,6 +20,7 @@ assert (calculateWrappingPaper "1x1x10" = 43)
 // Read input and calculate total
 let scriptDir: string = Path.GetDirectoryName __SOURCE_FILE__
 let inputPath = Path.Combine(scriptDir, "..", "input.txt")
+
 let total =
     File.ReadLines inputPath
     |> Seq.filter (fun line -> line.Length > 0)
