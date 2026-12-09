@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(assert (= 3 (loop-shift [0 3 5 4 3 0])))
+(assert (= 0 (loop-shift [1 0 0 3 5 4 3 0])))
+(assert (= 117440 (quine [0 3 5 4 3 0] 0 0)))
+(println (str "Clojure: " (solve (slurp "../input.txt") 2)))

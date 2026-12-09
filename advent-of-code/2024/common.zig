@@ -1,0 +1,9 @@
+pub const wires = @import("24/solver.zig");
+pub const day09 = @import("09/solver.zig");
+pub const day10 = @import("10/solver.zig");
+pub const day11 = @import("11/solver.zig");
+pub const day12 = @import("12/solver.zig");
+pub const day13 = @import("13/solver.zig");
+pub const day14 = @import("14/solver.zig");
+pub const day15 = @import("15/solver.zig");
+pub const day16 = @import("16/solver.zig");

@@ -1,5 +1,4 @@
 import gleam/bit_array
-import gleam/string
 
 type FileError
 
@@ -25,6 +24,13 @@ pub fn md5_bytes(text: String) -> BitArray {
   hash(Md5, text)
 }
 
+type HexCase {
+  Lowercase
+}
+
+@external(erlang, "binary", "encode_hex")
+fn encode_hex(bytes: BitArray, casing: HexCase) -> String
+
 pub fn md5(text: String) -> String {
-  text |> md5_bytes |> bit_array.base16_encode |> string.lowercase
+  encode_hex(md5_bytes(text), Lowercase)
 }

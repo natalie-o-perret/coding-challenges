@@ -1,0 +1,5 @@
+(require '[clojure.string])
+(load-file "../solver.clj")
+(assert (= 9 (solver/solve "{{<ab>},{<ab>},{<ab>},{<ab>}}" 1)))
+(assert (= 0 (solver/solve "{{<!!>},{<!!>}}" 2)))
+(println "Clojure:" (solver/solve (slurp "../input.txt") 1))

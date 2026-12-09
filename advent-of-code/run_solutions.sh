@@ -11,17 +11,23 @@ run_solution() (
         clojure) clojure -M solution.clj ;;
         rust)
             if [[ -f Cargo.toml ]]; then
-                RUSTFLAGS="${RUSTFLAGS:-} -C debug-assertions=yes" cargo run --release --quiet
+                RUSTFLAGS="${RUSTFLAGS:-} -C debug-assertions=yes -C overflow-checks=yes" cargo run --release --quiet
             else
                 # rustc also writes intermediate objects beside the output.
                 build_dir=$(mktemp -d)
                 trap 'rm -rf -- "$build_dir"' EXIT
                 binary="$build_dir/solution"
-                rustc -C opt-level=3 -C debug-assertions=yes solution.rs -o "$binary"
+                rustc -C opt-level=3 -C debug-assertions=yes -C overflow-checks=yes solution.rs -o "$binary"
                 "$binary"
             fi
             ;;
-        zig) zig run solution.zig -O ReleaseSafe ;;
+        zig)
+            if [[ -f ../../common.zig ]]; then
+                zig run -O ReleaseSafe --dep year -Mroot=solution.zig -O ReleaseSafe -Myear=../../common.zig
+            else
+                zig run solution.zig -O ReleaseSafe
+            fi
+            ;;
         go) GOTOOLCHAIN=local go run solution.go ;;
         gleam) gleam run -m solution ;;
         *) echo "Unknown language: $1" >&2; exit 2 ;;

@@ -1,0 +1,5 @@
+(load-file "../core.clj")
+(assert (= 16 (coordinates/solve "1, 1\n1, 6\n8, 3\n3, 4\n5, 5\n8, 9" 2 32)))
+(assert (= 13 (coordinates/solve "0,0" 2 3)))
+(assert (= 0 (coordinates/solve "0,0\n100,100" 2 10)))
+(println "Clojure:" (coordinates/solve (slurp "../input.txt") 2 10000))

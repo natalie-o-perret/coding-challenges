@@ -1,0 +1,14 @@
+[package]
+name = "solution_2023_03_01"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "solution_2023_03_01"
+path = "solution.rs"
+
+[dependencies]
+aoc2023 = { path = "../../rust" }
+
+[profile.release]
+overflow-checks = true

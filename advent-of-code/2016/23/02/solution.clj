@@ -1,0 +1,5 @@
+(load-file "../../common/assembunny.clj")
+(defn solve [text] (aoc2016.assembunny/run text 12 0))
+(aoc2016.assembunny/self-test)
+(assert (= 13 (solve "inc a")))
+(println (str "Clojure: " (solve (slurp "../input.txt"))))

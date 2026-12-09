@@ -1,0 +1,12 @@
+#[path = "../../device.rs"]
+mod device;
+fn solve(source: &str) -> i64 {
+    device::solve(source, 21, 1)
+}
+fn main() {
+    device::self_test();
+    println!(
+        "Rust: {}",
+        solve(&std::fs::read_to_string("../input.txt").unwrap())
+    );
+}

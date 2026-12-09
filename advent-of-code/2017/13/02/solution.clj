@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(assert (= 10 (solver/solve "0: 3\n1: 2\n4: 4\n6: 4" 2)))
+(assert (= -1 (solver/solve "1: 1" 2)))
+(assert (= -1 (solver/solve "0: 2\n1: 2" 2)))
+(println "Clojure:" (solver/solve (slurp "../input.txt") 2))

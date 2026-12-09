@@ -1,0 +1,5 @@
+(load-file "../../clojure/util.clj")
+(load-file "../../clojure/day18.clj")
+(defn solve [input] (aoc2021.day18/solve input 2))
+(aoc2021.day18/check)
+(println (str "Clojure: " (solve (slurp "../input.txt"))))

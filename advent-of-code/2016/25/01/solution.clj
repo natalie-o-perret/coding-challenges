@@ -1,0 +1,5 @@
+(load-file "../../common/assembunny.clj")
+(defn solve [text] (aoc2016.assembunny/clock-seed text))
+(aoc2016.assembunny/self-test)
+(assert (= 1 (solve "dec a\nout a\ninc a\nout a\njnz 1 -4")))
+(println (str "Clojure: " (solve (slurp "../input.txt"))))
