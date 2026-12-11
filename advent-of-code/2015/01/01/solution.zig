@@ -12,7 +12,7 @@ fn calculateFloor(source: []const u8) i32 {
     return floor;
 }
 
-pub fn main() !void {
+pub fn main(init: std.process.Init) !void {
     // Test cases with assertions
     std.debug.assert(calculateFloor("(())") == 0);
     std.debug.assert(calculateFloor("()()") == 0);
@@ -25,11 +25,9 @@ pub fn main() !void {
     std.debug.assert(calculateFloor(")())())") == -3);
 
     // Calculate and print the answer
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    defer _ = gpa.deinit();
-    const allocator = gpa.allocator();
+    const allocator = init.gpa;
 
-    const input = try std.fs.cwd().readFileAlloc(allocator, "../input.txt", 1024 * 1024);
+    const input = try std.Io.Dir.cwd().readFileAlloc(init.io, "../input.txt", allocator, .limited(1024 * 1024));
     defer allocator.free(input);
 
     std.debug.print("Zig: {d}\n", .{calculateFloor(input)});

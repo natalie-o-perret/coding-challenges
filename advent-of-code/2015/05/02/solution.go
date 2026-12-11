@@ -9,34 +9,27 @@ import (
 )
 
 func isNice(s string) bool {
-	// Check for a pair that appears at least twice without overlapping
-	hasPair := false
-	for i := 0; i < len(s)-1; i++ {
-		pair := s[i : i+2]
-		// Look for the same pair starting at least 2 positions later
-		if strings.Contains(s[i+2:], pair) {
-			hasPair = true
-			break
+	hasRepeat := false
+	for i := 0; i < len(s); i++ {
+		if s[i] < 'a' || s[i] > 'z' {
+			panic(fmt.Sprintf("invalid letter %q", s[i]))
+		}
+		if i >= 2 && s[i] == s[i-2] {
+			hasRepeat = true
 		}
 	}
-	if !hasPair {
+	if !hasRepeat {
 		return false
 	}
-
-	// Check for a letter that repeats with exactly one letter between
-	hasRepeat := false
-	for i := 0; i < len(s)-2; i++ {
-		if s[i] == s[i+2] {
-			hasRepeat = true
-			break
+	for i := 0; i+1 < len(s); i++ {
+		if strings.Contains(s[i+2:], s[i:i+2]) {
+			return true
 		}
 	}
-
-	return hasRepeat
+	return false
 }
 
 func main() {
-	// Test cases with assertions
 	if !isNice("qjhvhtzxzqqjkmpb") {
 		panic("Test failed: isNice(\"qjhvhtzxzqqjkmpb\") != true")
 	}
@@ -49,20 +42,28 @@ func main() {
 	if isNice("ieodomkazucvgmuy") {
 		panic("Test failed: isNice(\"ieodomkazucvgmuy\") != false")
 	}
+	if isNice("") || isNice("a") || isNice("aa") || isNice("aaa") {
+		panic("Test failed: short or overlapping pairs")
+	}
+	if !isNice("aaaa") || !isNice("abab") {
+		panic("Test failed: non-overlapping pairs")
+	}
 
-	// Read input and calculate result
-	_, filename, _, _ := runtime.Caller(0)
+	_, filename, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("cannot locate solution.go")
+	}
 	dir := filepath.Dir(filename)
 	inputPath := filepath.Join(dir, "..", "input.txt")
 	content, err := os.ReadFile(inputPath)
 	if err != nil {
 		panic(err)
 	}
-	strings_list := strings.Split(strings.TrimSpace(string(content)), "\n")
 
 	count := 0
-	for _, s := range strings_list {
-		if isNice(s) {
+	for line := range strings.Lines(string(content)) {
+		line = strings.TrimSuffix(strings.TrimSuffix(line, "\n"), "\r")
+		if isNice(line) {
 			count++
 		}
 	}

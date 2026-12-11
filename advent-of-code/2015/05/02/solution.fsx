@@ -6,11 +6,9 @@ let isNice (s: string) =
         |> Seq.exists (fun i ->
             let pair = s.Substring(i, 2)
             s.IndexOf(pair, i + 2) >= 0)
-    
-    let hasRepeat =
-        seq { 0 .. s.Length - 3 }
-        |> Seq.exists (fun i -> s.[i] = s.[i + 2])
-    
+
+    let hasRepeat = seq { 0 .. s.Length - 3 } |> Seq.exists (fun i -> s.[i] = s.[i + 2])
+
     hasPair && hasRepeat
 
 // Test cases with assertions

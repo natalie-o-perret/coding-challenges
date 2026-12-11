@@ -16,16 +16,14 @@ fn calculateWrappingPaper(dimensions: []const u8) !u32 {
     return surface_area + slack;
 }
 
-pub fn main() !void {
+pub fn main(init: std.process.Init) !void {
     // Test cases with assertions
     std.debug.assert(try calculateWrappingPaper("2x3x4") == 58);
     std.debug.assert(try calculateWrappingPaper("1x1x10") == 43);
 
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    defer _ = gpa.deinit();
-    const allocator = gpa.allocator();
+    const allocator = init.gpa;
 
-    const input = try std.fs.cwd().readFileAlloc(allocator, "../input.txt", 1024 * 1024);
+    const input = try std.Io.Dir.cwd().readFileAlloc(init.io, "../input.txt", allocator, .limited(1024 * 1024));
     defer allocator.free(input);
 
     var total: u32 = 0;

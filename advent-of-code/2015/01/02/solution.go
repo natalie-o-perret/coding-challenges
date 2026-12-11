@@ -5,9 +5,13 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"strings"
 )
 
 func findBasementPosition(source string) int {
+	if strings.Trim(source, "()") != "" {
+		panic("instructions must contain only '(' and ')'")
+	}
 	floor := 0
 	for position, char := range source {
 		switch char {
@@ -18,14 +22,16 @@ func findBasementPosition(source string) int {
 		}
 
 		if floor == -1 {
-			return position + 1 // 1-indexed
+			return position + 1
 		}
 	}
 	return 0
 }
 
 func main() {
-	// Test cases with assertions
+	if findBasementPosition("") != 0 || findBasementPosition("(())") != 0 {
+		panic("Test failed: basement not reached")
+	}
 	if findBasementPosition(")") != 1 {
 		panic("Test failed: )")
 	}
@@ -33,10 +39,15 @@ func main() {
 		panic("Test failed: ()())")
 	}
 
-	// Calculate and print the answer
-	_, filename, _, _ := runtime.Caller(0)
+	_, filename, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("cannot locate solution.go")
+	}
 	scriptDir := filepath.Dir(filename)
 	inputPath := filepath.Join(scriptDir, "..", "input.txt")
-	data, _ := os.ReadFile(inputPath)
-	fmt.Printf("Go: %d\n", findBasementPosition(string(data)))
+	data, err := os.ReadFile(inputPath)
+	if err != nil {
+		panic(err)
+	}
+	fmt.Printf("Go: %d\n", findBasementPosition(strings.TrimSpace(string(data))))
 }

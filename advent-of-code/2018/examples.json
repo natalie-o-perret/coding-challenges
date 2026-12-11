@@ -1,0 +1,603 @@
+[
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "+1\n-2\n+3\n+1\n",
+    "answers": [
+      3,
+      2
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "+3\n+3\n+4\n-2\n-4\n",
+    "answers": [
+      4,
+      10
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "-3\n-3\n-4\n+2\n+4\n",
+    "answers": [
+      -4,
+      -10
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "+1\n-1\n",
+    "answers": [
+      0,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "+1000000000\n-999999999\n",
+    "answers": [
+      1,
+      1000000000
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 1,
+    "input": "-1000000000\n+999999999\n",
+    "answers": [
+      -1,
+      -1000000000
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 2,
+    "input": "abcdef\nbababc\nabbcde\nabcccd\naabcdd\nabcdee\nababab\n",
+    "answers": [
+      12,
+      "abcde"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 2,
+    "input": "abcde\nfghij\nklmno\npqrst\nfguij\naxcye\nwvxyz\n",
+    "answers": [
+      0,
+      "fgij"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 2,
+    "input": "ab\nba\nabc\nfghij\nfguij\n",
+    "answers": [
+      0,
+      "fgij"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 2,
+    "input": "abc\nabc\naxc\n",
+    "answers": [
+      0,
+      "ac"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 3,
+    "input": "#1 @ 1,3: 4x4\n#2 @ 3,1: 4x4\n#3 @ 5,5: 2x2\n",
+    "answers": [
+      4,
+      3
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 3,
+    "input": "#1 @ 0,0: 1000000000x2\n#2 @ 0,0: 1000000000x2\n#3 @ 1000000000,0: 2x2\n",
+    "answers": [
+      2000000000,
+      3
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 3,
+    "input": "#42 @ 999999999,0: 2x2\n",
+    "answers": [
+      0,
+      42
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 4,
+    "input": "[1518-11-05 00:55] wakes up\n[1518-11-01 00:00] Guard #10 begins shift\n[1518-11-01 00:05] falls asleep\n[1518-11-01 00:25] wakes up\n[1518-11-01 00:30] falls asleep\n[1518-11-01 00:55] wakes up\n[1518-11-01 23:58] Guard #99 begins shift\n[1518-11-02 00:40] falls asleep\n[1518-11-02 00:50] wakes up\n[1518-11-03 00:05] Guard #10 begins shift\n[1518-11-03 00:24] falls asleep\n[1518-11-03 00:29] wakes up\n[1518-11-04 00:02] Guard #99 begins shift\n[1518-11-04 00:36] falls asleep\n[1518-11-04 00:46] wakes up\n[1518-11-05 00:03] Guard #99 begins shift\n[1518-11-05 00:45] falls asleep\n",
+    "answers": [
+      240,
+      4455
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 5,
+    "input": "dabAcCaCBAcCcaDA\n",
+    "answers": [
+      10,
+      4
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 6,
+    "input": "1, 1\n1, 6\n8, 3\n3, 4\n5, 5\n8, 9\n",
+    "answers": [
+      17,
+      5554416
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 7,
+    "input": "Step C must be finished before step A can begin.\nStep C must be finished before step F can begin.\nStep A must be finished before step B can begin.\nStep A must be finished before step D can begin.\nStep B must be finished before step E can begin.\nStep D must be finished before step E can begin.\nStep F must be finished before step E can begin.\n",
+    "answers": [
+      "CABDFE",
+      253
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 7,
+    "input": "Step A must be finished before step D can begin.\nStep B must be finished before step C can begin.\nStep D must be finished before step E can begin.\nStep C must be finished before step E can begin.\n",
+    "answers": [
+      "ABCDE",
+      190
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 8,
+    "input": "2 3 0 3 10 11 12 1 1 0 1 99 2 1 1 2\n",
+    "answers": [
+      138,
+      66
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 8,
+    "input": "1 3 0 1 7 0 1 2\n",
+    "answers": [
+      10,
+      7
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 9,
+    "input": "9 players; last marble is worth 25 points\n",
+    "answers": [
+      32,
+      22563
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "input": "position=<0,0> velocity=<1,0>\nposition=<2000002,0> velocity=<-1,0>\n",
+    "answers": [
+      "#",
+      1000001
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "input": "position=<0,0> velocity=<0,0>\nposition=<4,40> velocity=<-1,-2>\n",
+    "answers": [
+      "#...............#",
+      20
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "input": "position=<0,0> velocity=<0,0>\nposition=<2,2> velocity=<0,0>\n",
+    "answers": [
+      "#..\n...\n..#",
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 10,
+    "input": "position=< 9,  1> velocity=< 0,  2>\nposition=< 7,  0> velocity=<-1,  0>\nposition=< 3, -2> velocity=<-1,  1>\nposition=< 6, 10> velocity=<-2, -1>\nposition=< 2, -4> velocity=< 2,  2>\nposition=<-6, 10> velocity=< 2, -2>\nposition=< 1,  8> velocity=< 1, -1>\nposition=< 1,  7> velocity=< 1,  0>\nposition=<-3, 11> velocity=< 1, -2>\nposition=< 7,  6> velocity=<-1, -1>\nposition=<-2,  3> velocity=< 1,  0>\nposition=<-4,  3> velocity=< 2,  0>\nposition=<10, -3> velocity=<-1,  1>\nposition=< 5, 11> velocity=< 1, -2>\nposition=< 4,  7> velocity=< 0, -1>\nposition=< 8, -2> velocity=< 0,  1>\nposition=<15,  0> velocity=<-2,  0>\nposition=< 1,  6> velocity=< 1,  0>\nposition=< 8,  9> velocity=< 0, -1>\nposition=< 3,  3> velocity=<-1,  1>\nposition=< 0,  5> velocity=< 0, -1>\nposition=<-2,  2> velocity=< 2,  0>\nposition=< 5, -2> velocity=< 1,  2>\nposition=< 1,  4> velocity=< 2,  1>\nposition=<-2,  7> velocity=< 2, -2>\nposition=< 3,  6> velocity=<-1, -1>\nposition=< 5,  0> velocity=< 1,  0>\nposition=<-6,  0> velocity=< 2,  0>\nposition=< 5,  9> velocity=< 1, -2>\nposition=<14,  7> velocity=<-2,  0>\nposition=<-3,  6> velocity=< 2, -1>\n",
+    "answers": [
+      "#...#..###\n#...#...#.\n#...#...#.\n#####...#.\n#...#...#.\n#...#...#.\n#...#...#.\n#...#..###",
+      3
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 11,
+    "input": "18\n",
+    "answers": [
+      "33,45",
+      "90,269,16"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "input": "initial state: #\n\n..#.. => #\n...#. => #\n..##. => #\n",
+    "answers": [
+      -10,
+      -25000000000
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "input": "initial state: #\n\n.#... => #\n",
+    "answers": [
+      20,
+      50000000000
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "input": "initial state: #\n",
+    "answers": [
+      0,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 12,
+    "input": "initial state: #..#.#..##......###...###\n\n...## => #\n..#.. => #\n.#... => #\n.#.#. => #\n.#.## => #\n.##.. => #\n.#### => #\n#.#.# => #\n#.### => #\n##.#. => #\n##.## => #\n###.. => #\n###.# => #\n####. => #\n",
+    "answers": [
+      325,
+      999999999374
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 13,
+    "input": "/>-<\\\n|   |\n| /<+-\\\n| | | v\n\\>+</ |\n  |   ^\n  \\<->/\n",
+    "answers": [
+      "2,0",
+      "6,4"
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 14,
+    "input": "9\n",
+    "answers": [
+      "5158916779",
+      13
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#######\n#.G...#\n#...EG#\n#.#.#G#\n#..G#E#\n#.....#\n#######\n",
+    "answers": [
+      27730,
+      4988
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#######\n#G..#E#\n#E#E.E#\n#G.##.#\n#...#E#\n#...E.#\n#######\n",
+    "answers": [
+      36334,
+      29064
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#######\n#E..EG#\n#.#G.E#\n#E.##E#\n#G..#.#\n#..E#.#\n#######\n",
+    "answers": [
+      39514,
+      31284
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#######\n#E.G#.#\n#.#G..#\n#G.#.G#\n#G..#.#\n#...E.#\n#######\n",
+    "answers": [
+      27755,
+      3478
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#######\n#.E...#\n#.#..G#\n#.###.#\n#E#G#G#\n#...#G#\n#######\n",
+    "answers": [
+      28944,
+      6474
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#########\n#G......#\n#.E.#...#\n#..##..G#\n#...##..#\n#...#...#\n#.G...G.#\n#.....G.#\n#########\n",
+    "answers": [
+      18740,
+      1140
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 15,
+    "input": "#####\n#EG.#\n#####\n",
+    "answers": [
+      134,
+      134
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 16,
+    "input": "Before: [1, 2, 6, 5]\n0 0 1 1\nAfter:  [1, 1, 6, 5]\n\nBefore: [4, 4, 9, 8]\n0 0 1 1\nAfter:  [4, 0, 9, 8]\n\nBefore: [4, 9, 5, 0]\n0 2 1 2\nAfter:  [4, 9, 0, 0]\n\nBefore: [5, 4, 2, 0]\n1 2 1 2\nAfter:  [5, 4, 0, 0]\n\nBefore: [5, 4, 7, 7]\n1 2 3 1\nAfter:  [5, 1, 7, 7]\n\nBefore: [6, 5, 4, 0]\n2 2 2 0\nAfter:  [1, 5, 4, 0]\n\nBefore: [1, 9, 7, 0]\n2 1 3 0\nAfter:  [1, 9, 7, 0]\n\nBefore: [5, 1, 7, 9]\n3 0 1 3\nAfter:  [5, 1, 7, 6]\n\nBefore: [7, 7, 9, 1]\n4 2 2 2\nAfter:  [7, 7, 0, 1]\n\nBefore: [4, 1, 5, 7]\n4 2 1 3\nAfter:  [4, 1, 5, 1]\n\nBefore: [4, 5, 0, 4]\n4 1 0 3\nAfter:  [4, 5, 0, 0]\n\nBefore: [5, 9, 8, 9]\n4 0 1 2\nAfter:  [5, 9, 0, 9]\n\nBefore: [9, 6, 2, 9]\n5 1 0 0\nAfter:  [0, 6, 2, 9]\n\nBefore: [1, 2, 3, 6]\n5 1 0 1\nAfter:  [1, 0, 3, 6]\n\nBefore: [6, 0, 7, 9]\n5 3 3 0\nAfter:  [27, 0, 7, 9]\n\nBefore: [6, 1, 0, 0]\n6 3 0 2\nAfter:  [6, 1, 0, 0]\n\nBefore: [7, 1, 3, 9]\n6 3 2 2\nAfter:  [7, 1, 1, 9]\n\nBefore: [1, 3, 5, 0]\n6 2 3 0\nAfter:  [0, 3, 5, 0]\n\nBefore: [2, 4, 8, 5]\n6 0 0 3\nAfter:  [2, 4, 8, 2]\n\nBefore: [4, 6, 6, 3]\n7 3 2 3\nAfter:  [4, 6, 6, 0]\n\nBefore: [9, 7, 4, 5]\n7 3 3 2\nAfter:  [9, 7, 0, 5]\n\nBefore: [2, 5, 4, 0]\n7 1 0 0\nAfter:  [1, 5, 4, 0]\n\nBefore: [3, 9, 9, 6]\n8 1 1 1\nAfter:  [3, 18, 9, 6]\n\nBefore: [5, 7, 9, 7]\n9 2 3 1\nAfter:  [5, 1, 9, 7]\n\nBefore: [8, 8, 0, 7]\n9 0 2 0\nAfter:  [0, 8, 0, 7]\n\nBefore: [4, 7, 9, 3]\n9 0 0 1\nAfter:  [4, 0, 9, 3]\n\nBefore: [6, 1, 9, 5]\n10 3 3 3\nAfter:  [6, 1, 9, 3]\n\nBefore: [9, 5, 2, 9]\n11 2 0 0\nAfter:  [11, 5, 2, 9]\n\nBefore: [6, 6, 6, 1]\n11 0 0 3\nAfter:  [6, 6, 6, 6]\n\nBefore: [1, 7, 9, 1]\n12 1 2 3\nAfter:  [1, 7, 9, 0]\n\nBefore: [6, 0, 1, 5]\n12 3 1 2\nAfter:  [6, 0, 0, 5]\n\nBefore: [6, 5, 6, 8]\n12 0 0 1\nAfter:  [6, 0, 6, 8]\n\nBefore: [9, 5, 0, 1]\n12 1 3 3\nAfter:  [9, 5, 0, 1]\n\nBefore: [9, 3, 4, 0]\n13 1 3 2\nAfter:  [9, 3, 0, 0]\n\nBefore: [8, 3, 4, 8]\n13 3 1 3\nAfter:  [8, 3, 4, 24]\n\nBefore: [8, 5, 9, 0]\n14 3 2 0\nAfter:  [2, 5, 9, 0]\n\nBefore: [7, 4, 1, 9]\n14 0 2 3\nAfter:  [7, 4, 1, 7]\n\nBefore: [7, 1, 0, 9]\n15 3 0 0\nAfter:  [9, 1, 0, 9]\n\nBefore: [0, 1, 4, 2]\n15 1 1 0\nAfter:  [1, 1, 4, 2]\n\nBefore: [6, 9, 9, 8]\n15 3 3 0\nAfter:  [8, 9, 9, 8]\n\nBefore: [3, 2, 1, 1]\n10 2 1 2\nAfter:  [3, 2, 2, 1]\n\n\n10 3 0 0\n3 0 2 0\n5 0 2 0\n14 0 3 0\n9 0 2 0\n10 2 0 1\n8 0 1 0\n13 0 1 0\n11 0 1 0\n6 0 1 0\n15 0 0 2\n4 3 0 3\n2 0 1 3\n7 0 1 3\n12 2 0 3\n0 0 2 3\n1 0 2 3\n8 0 3 0\n3 0 3 0\n",
+    "answers": [
+      32,
+      6
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "input": "x=495, y=2..7\ny=7, x=495..501\nx=501, y=3..7\nx=498, y=2..4\nx=506, y=1..2\nx=498, y=10..13\nx=504, y=10..13\ny=13, x=498..504\n",
+    "answers": [
+      57,
+      29
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "input": "x=498, y=1..2\nx=501, y=1..3\ny=3, x=500..501\n",
+    "answers": [
+      4,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "input": "x=499, y=1..3\nx=501, y=1..3\ny=3, x=499..501\n",
+    "answers": [
+      8,
+      2
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 17,
+    "input": "x=495, y=2..2\nx=496, y=2..2\nx=496, y=7..7\nx=496, y=8..8\nx=497, y=7..7\nx=498, y=2..2\nx=499, y=1..1\nx=499, y=4..4\nx=499, y=5..5\nx=499, y=6..6\nx=499, y=7..7\nx=500, y=6..6\nx=500, y=7..7\nx=501, y=4..4\nx=501, y=7..7\nx=502, y=2..2\nx=502, y=6..6\nx=502, y=7..7\nx=503, y=2..2\nx=503, y=4..4\nx=503, y=5..5\nx=503, y=6..6\nx=504, y=4..4\nx=504, y=6..6\nx=504, y=9..9\nx=505, y=5..5\nx=505, y=7..7\nx=505, y=8..8\nx=505, y=9..9\n",
+    "answers": [
+      29,
+      6
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "input": ".#.#...|#.\n.....#|##|\n.|..|...#.\n..|#.....#\n#.#|||#|#|\n...#.||...\n.|....|...\n||...#|.#|\n|.||||..|.\n...#.|..|.\n",
+    "answers": [
+      1147,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 18,
+    "input": "#....|..|.|.\n..|.#.#||...\n..#|.|..|#|#\n#..##|||.#|.\n...|#|||#...\n|||#||##|#..\n#....|.||###\n|||||||##.#|\n.#|.|.#.|###\n.|.|.#.|#...\n....|.||..||\n.|##.#||.|||\n",
+    "answers": [
+      160,
+      360
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "input": "#ip 5\naddi 0 7 0\nseti 99 0 5\n",
+    "answers": [
+      7,
+      8
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "input": "#ip 5\nseti 6 0 4\nseti 1 0 1\nseti 1 0 2\nmulr 1 2 3\neqrr 3 4 3\naddr 3 5 5\naddi 5 1 5\naddi 0 1 0\naddi 2 1 2\ngtrr 2 4 3\naddr 5 3 5\nseti 2 0 5\naddi 1 1 1\ngtrr 1 4 3\naddr 3 5 5\nseti 1 0 5\naddi 0 1000 0\nseti 99 0 5\n",
+    "answers": [
+      1004,
+      1005
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 19,
+    "input": "#ip 5\nseti 1000000 0 4\nseti 1 0 1\nseti 1 0 2\nmulr 1 2 3\neqrr 3 4 3\naddr 3 5 5\naddi 5 1 5\naddr 1 0 0\naddi 2 1 2\ngtrr 2 4 3\naddr 5 3 5\nseti 2 0 5\naddi 1 1 1\ngtrr 1 4 3\naddr 3 5 5\nseti 1 0 5\naddi 0 1000 0\nseti 99 0 5\n",
+    "answers": [
+      2481437,
+      2481438
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 20,
+    "input": "^ENWWW(NEEE|SSE(EE|N))$\n",
+    "answers": [
+      10,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 20,
+    "input": "^(E|NNNN)SSSS$\n",
+    "answers": [
+      5,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 20,
+    "input": "^NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN$\n",
+    "answers": [
+      1000,
+      1
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 21,
+    "input": "#ip 5\nseti 0 0 2\nseti 1 0 1\ngtri 2 1 3\naddr 1 3 1\neqrr 1 0 3\naddr 3 5 5\nseti 7 0 5\nseti 99 0 5\naddi 2 1 2\ngtri 2 2 3\naddr 3 5 5\nseti 0 0 5\nseti 0 0 2\nseti 0 0 5\n",
+    "answers": [
+      1,
+      2
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 21,
+    "input": "#ip 5\nseti 0 0 2\naddi 2 -1 1\neqrr 1 0 3\naddr 3 5 5\nseti 5 0 5\nseti 99 0 5\naddi 2 1 2\ngtri 2 2 3\naddr 3 5 5\nseti 0 0 5\nseti 0 0 2\nseti 0 0 5\n",
+    "answers": [
+      0,
+      1
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 21,
+    "input": "#ip 5\nseti 1000000000000 0 4\nseti 0 0 1\naddi 1 1 2\nmuli 2 256 2\ngtrr 2 4 2\naddr 2 5 5\naddi 5 1 5\nseti 9 0 5\naddi 1 1 1\nseti 1 0 5\nsetr 1 0 4\nseti 11 0 5\neqrr 4 0 3\naddr 3 5 5\nseti 0 0 5\n",
+    "answers": [
+      3906250000,
+      0
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 22,
+    "input": "depth: 510\ntarget: 10,10\n",
+    "answers": [
+      114,
+      45
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 22,
+    "input": "depth: 27\ntarget: 2,5\n",
+    "answers": [
+      11,
+      9
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 23,
+    "input": "pos=<10,12,12>, r=2\npos=<12,14,12>, r=2\npos=<16,12,12>, r=4\npos=<14,14,14>, r=6\npos=<50,50,50>, r=200\npos=<10,10,10>, r=5\n",
+    "answers": [
+      6,
+      36
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 23,
+    "input": "pos=<5,0,0>, r=0\npos=<2,0,0>, r=0\n",
+    "answers": [
+      1,
+      2
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 23,
+    "input": "pos=<-5,-5,-5>, r=1\npos=<-4,-5,-5>, r=0\n",
+    "answers": [
+      2,
+      14
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 23,
+    "input": "pos=<-10,0,0>, r=1\npos=<-10,0,0>, r=0\npos=<1,0,0>, r=0\n",
+    "answers": [
+      2,
+      10
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 24,
+    "input": "Immune System:\n1 units each with 10 hit points with an attack that does 1 fire damage at initiative 2\nInfection:\n1 units each with 10 hit points with an attack that does 10 cold damage at initiative 1\n",
+    "answers": [
+      1,
+      1
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 24,
+    "input": "Immune System:\n1 units each with 10 hit points with an attack that does 10 fire damage at initiative 2\nInfection:\n1 units each with 10 hit points with an attack that does 1 cold damage at initiative 1\n",
+    "answers": [
+      1,
+      1
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 24,
+    "input": "Immune System:\n17 units each with 5390 hit points (weak to radiation, bludgeoning) with an attack that does 4507 fire damage at initiative 2\n989 units each with 1274 hit points (immune to fire; weak to bludgeoning, slashing) with an attack that does 25 slashing damage at initiative 3\n\nInfection:\n801 units each with 4706 hit points (weak to radiation) with an attack that does 116 bludgeoning damage at initiative 1\n4485 units each with 2961 hit points (immune to radiation; weak to fire, cold) with an attack that does 12 slashing damage at initiative 4\n",
+    "answers": [
+      5216,
+      51
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 24,
+    "input": "Immune System:\n10 units each with 17 hit points (weak to cold) with an attack that does 5 cold damage at initiative 6\n7 units each with 30 hit points (weak to slashing) with an attack that does 13 fire damage at initiative 4\n2 units each with 52 hit points with an attack that does 11 slashing damage at initiative 2\n\nInfection:\n13 units each with 38 hit points with an attack that does 12 fire damage at initiative 5\n3 units each with 11 hit points with an attack that does 13 slashing damage at initiative 3\n9 units each with 37 hit points (weak to fire) with an attack that does 3 cold damage at initiative 1\n",
+    "answers": [
+      16,
+      5
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 25,
+    "input": "0,0,0,0\n0,0,0,0\n3,0,0,0\n6,0,0,0\n10,0,0,0\n",
+    "answers": [
+      2
+    ]
+  },
+  {
+    "year": 2018,
+    "day": 25,
+    "input": "0,0,0,0\n3,0,0,0\n0,3,0,0\n0,0,3,0\n0,0,0,3\n0,0,0,6\n9,0,0,0\n12,0,0,0\n",
+    "answers": [
+      2
+    ]
+  }
+]

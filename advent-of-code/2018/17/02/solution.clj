@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(check)
+(def solve-pair solve)
+(defn solve [source] (second (solve-pair source)))
+(println (str "Clojure: " (solve (slurp "../input.txt"))))

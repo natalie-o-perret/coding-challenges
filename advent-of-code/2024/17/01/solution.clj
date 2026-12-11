@@ -1,0 +1,6 @@
+(load-file "../solver.clj")
+(assert (= [4 6 3 5 6 3 5 2 1 0] (run-vm [0 1 5 4 3 0] 729 0 0 20)))
+(assert (= [4] (run-vm [6 1 7 2 4 0 1 3 2 5 5 5] 20 0 0 20)))
+(assert (nil? (run-vm [3 0] 1 0 0 20)))
+(assert (= [1] (run-vm [3 3 0 5 4 3 6 0] 1 0 0 20)))
+(println (str "Clojure: " (solve (slurp "../input.txt") 1)))

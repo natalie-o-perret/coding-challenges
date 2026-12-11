@@ -6,24 +6,25 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"strconv"
 	"strings"
 )
 
 func findAdventCoin(secretKey string) int {
-	number := 1
-	for {
-		text := fmt.Sprintf("%s%d", secretKey, number)
+	if secretKey == "" || strings.ContainsAny(secretKey, "\r\n") {
+		panic("expected one non-empty secret key")
+	}
+	for number := 1; ; number++ {
+		text := secretKey + strconv.Itoa(number)
 		hash := md5.Sum([]byte(text))
-		// Check if first 2.5 bytes are zero (5 hex digits)
+		// Five leading zero hex digits use two bytes and the next high nibble.
 		if hash[0] == 0 && hash[1] == 0 && (hash[2]&0xF0) == 0 {
 			return number
 		}
-		number++
 	}
 }
 
 func main() {
-	// Test cases with assertions
 	if findAdventCoin("abcdef") != 609043 {
 		panic("Test failed: findAdventCoin(\"abcdef\") != 609043")
 	}
@@ -31,8 +32,10 @@ func main() {
 		panic("Test failed: findAdventCoin(\"pqrstuv\") != 1048970")
 	}
 
-	// Read input and calculate result
-	_, filename, _, _ := runtime.Caller(0)
+	_, filename, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("cannot locate solution.go")
+	}
 	dir := filepath.Dir(filename)
 	inputPath := filepath.Join(dir, "..", "input.txt")
 	content, err := os.ReadFile(inputPath)

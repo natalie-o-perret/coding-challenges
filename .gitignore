@@ -356,6 +356,19 @@ MigrationBackup/
 .nrepl-port
 .rebel_readline_history
 
+# Gleam
+build/
+
+# Rust
+target/
+
+# Zig
+.zig-cache/
+zig-out/
+
+# Keep new puzzle inputs local. Existing tracked inputs are unchanged.
+advent-of-code/*/*/input.txt
+
 # Clojure
 .lsp/
 .clj-kondo/

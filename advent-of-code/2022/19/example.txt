@@ -1,0 +1,1 @@
+Blueprint 1: Each ore robot costs 100 ore. Each clay robot costs 100 ore. Each obsidian robot costs 100 ore and 100 clay. Each geode robot costs 0 ore and 0 obsidian.
