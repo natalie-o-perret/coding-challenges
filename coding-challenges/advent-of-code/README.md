@@ -15,7 +15,7 @@ languages: 513 parts and 4,104 native implementations, each checked with CLI exa
 
 ## Run
 
-Put your input in the day's `input.txt`, then run from the repository root:
+Put your input in the day's `input.txt`, then run from the `coding-challenges` folder:
 
 ```sh
 bash advent-of-code/2015/01/01/run_all.sh
