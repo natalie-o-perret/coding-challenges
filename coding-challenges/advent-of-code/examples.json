@@ -1,0 +1,83 @@
+[
+  {"year": 2015, "day": 1, "input": "()())\n", "answers": [-1, 5]},
+  {"year": 2015, "day": 2, "input": "2x3x4\n1x1x10\n", "answers": [101, 48]},
+  {"year": 2015, "day": 3, "input": "^v^v^v^v^v\n", "answers": [2, 11]},
+  {"year": 2015, "day": 4, "input": "abcdef674283\n", "answers": [9, 9]},
+  {"year": 2015, "day": 4, "input": "abcdef\n", "answers": [609043, 6742839], "slow": true},
+  {
+    "year": 2015,
+    "day": 5,
+    "input": "ugknbfddgicrmopn\naaa\njchzalrnumimnmhp\nhaegwjzuvuyypxyu\ndvszwmarrgswjxmb\nqjhvhtzxzqqjkmpb\nxxyxx\nuurcxstgmygtbstg\nieodomkazucvgmuy\naaaa\naa\na\n\nx\n",
+    "answers": [3, 3]
+  },
+  {
+    "year": 2015,
+    "day": 6,
+    "input": "turn on 0,0 through 0,0\ntoggle 0,0 through 999,999\nturn off 499,499 through 500,500\n",
+    "answers": [999995, 1999997]
+  },
+  {
+    "year": 2015,
+    "day": 7,
+    "input": "123 -> x\n456 -> y\nx AND y -> d\nx OR y -> e\nx LSHIFT 2 -> f\ny RSHIFT 2 -> g\nNOT x -> h\nNOT y -> i\n1 -> b\nb LSHIFT 1 -> a\n",
+    "answers": [2, 4]
+  },
+  {"year": 2015, "day": 8, "input": "\"\"\n\"abc\"\n\"aaa\\\"aaa\"\n\"\\x27\"\n", "answers": [12, 19]},
+  {
+    "year": 2015,
+    "day": 9,
+    "input": "London to Dublin = 464\nLondon to Belfast = 518\nDublin to Belfast = 141\n",
+    "answers": [605, 982]
+  },
+  {"year": 2015, "day": 10, "input": "1\n", "answers": [82350, 1166642]},
+  {"year": 2015, "day": 11, "input": "abcdefgh\n", "answers": ["abcdffaa", "abcdffbb"]},
+  {"year": 2015, "day": 12, "input": "{\"a\":[1,{\"b\":\"red\",\"c\":2},3],\"d\":4}\n", "answers": [10, 8]},
+  {"year": 2015, "day": 12, "input": "{\"red\":5,\"a\":[\"red\",2],\"s\":\"100\",\"b\":{\"red\":3}}\n", "answers": [10, 10]},
+  {
+    "year": 2015,
+    "day": 13,
+    "input": "A would lose 1 happiness units by sitting next to B.\nA would lose 2 happiness units by sitting next to C.\nB would lose 3 happiness units by sitting next to A.\nB would lose 4 happiness units by sitting next to C.\nC would lose 5 happiness units by sitting next to A.\nC would lose 6 happiness units by sitting next to B.\n",
+    "answers": [-21, -11]
+  },
+  {
+    "year": 2015,
+    "day": 14,
+    "input": "Comet can fly 14 km/s for 10 seconds, but then must rest for 127 seconds.\nDancer can fly 16 km/s for 11 seconds, but then must rest for 162 seconds.\n",
+    "answers": [2660, 1564]
+  },
+  {
+    "year": 2015,
+    "day": 15,
+    "input": "Butterscotch: capacity -1, durability -2, flavor 6, texture 3, calories 8\nCinnamon: capacity 2, durability 3, flavor -2, texture -1, calories 3\n",
+    "answers": [62842880, 57600000]
+  },
+  {
+    "year": 2015,
+    "day": 16,
+    "input": "Sue 1: cats: 7, trees: 3, pomeranians: 3\nSue 2: cats: 8, trees: 4, pomeranians: 2\n",
+    "answers": [1, 2]
+  },
+  {"year": 2015, "day": 17, "input": "100\n50\n50\n75\n75\n150\n", "answers": [4, 1]},
+  {"year": 2015, "day": 18, "input": "...\n...\n...\n", "answers": [0, 4]},
+  {
+    "year": 2015,
+    "day": 19,
+    "input": "e => H\ne => O\nH => HO\nH => OH\nO => HH\n\nHOH\n",
+    "answers": [4, 3]
+  },
+  {
+    "year": 2015,
+    "day": 19,
+    "input": "e => H\ne => O\nH => HO\nH => OH\nO => HH\n\nHOHOHO\n",
+    "answers": [7, 6]
+  },
+  {"year": 2015, "day": 19, "input": "e => He\nH => HO\n\nHOe\n", "answers": [2, 2]},
+  {"year": 2015, "day": 20, "input": "150\n", "answers": [8, 8]},
+  {"year": 2015, "day": 20, "input": "11\n", "answers": [2, 1]},
+  {"year": 2015, "day": 21, "input": "Hit Points: 104\nDamage: 8\nArmor: 1\n", "answers": [78, 148]},
+  {"year": 2015, "day": 22, "input": "Hit Points: 55\nDamage: 8\n", "answers": [953, 1289]},
+  {"year": 2015, "day": 23, "input": "jio a, +2\ninc b\ninc b\n", "answers": [2, 1]},
+  {"year": 2015, "day": 24, "input": "1\n2\n3\n4\n5\n7\n8\n9\n10\n11\n", "answers": [99, 44]},
+  {"year": 2015, "day": 24, "input": "1\n1\n1\n1\n2\n2\n2\n2\n", "answers": [4, 2]},
+  {"year": 2015, "day": 25, "input": "row 6, column 6\n", "answers": [27995004]}
+]

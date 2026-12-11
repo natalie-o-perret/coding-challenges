@@ -1,0 +1,1 @@
+{:deps {org.clojure/data.json {:mvn/version "2.5.2"}}}

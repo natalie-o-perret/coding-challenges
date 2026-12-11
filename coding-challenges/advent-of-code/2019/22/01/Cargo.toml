@@ -1,0 +1,10 @@
+[package]
+name = "solution"
+version = "1.0.0"
+edition = "2024"
+[[bin]]
+name = "solution"
+path = "solution.rs"
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"

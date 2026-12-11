@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(assert (= "baedc" (solver/dance "s1,x3/4,pe/b" 5 1)))
+(assert (= "ceadb" (solver/dance "s1,x3/4,pe/b" 5 2)))
+(assert (= "abcde" (solver/dance "s1,x3/4,pe/b" 5 1000000000)))
+(println "Clojure:" (solver/solve (slurp "../input.txt") 2))

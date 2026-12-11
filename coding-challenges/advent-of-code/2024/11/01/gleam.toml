@@ -1,0 +1,7 @@
+name = "solution"
+version = "1.0.0"
+target = "erlang"
+[dependencies]
+aoc = { path = "../../../gleam" }
+puzzle = { path = "../gleam" }
+gleam_stdlib = ">= 1.0.0 and < 2.0.0"

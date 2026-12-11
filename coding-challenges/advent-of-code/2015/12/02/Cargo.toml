@@ -1,0 +1,11 @@
+[package]
+name = "solution"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "solution"
+path = "solution.rs"
+
+[dependencies]
+serde_json = "1.0"

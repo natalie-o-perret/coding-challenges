@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(check)
+(def solve-maze solve)
+(defn solve [source] (second (solve-maze source 1000)))
+(println (str "Clojure: " (solve (slurp "../input.txt"))))

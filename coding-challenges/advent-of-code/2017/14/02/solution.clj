@@ -1,0 +1,5 @@
+(load-file "../solver.clj")
+(assert (= 2 (solver/region-count [0 1 129 258])))
+(assert (= 2 (solver/region-count [127 128])))
+(assert (= 1242 (solver/solve "flqrgnkx" 2)))
+(println "Clojure:" (solver/solve (slurp "../input.txt") 2))
