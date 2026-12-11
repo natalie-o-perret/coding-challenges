@@ -1,5 +1,7 @@
-# CodingChallenges
-My coding challenges solution(s) =]
+# practice
 
-- [Advent of Code](advent-of-code/README.md): F#, C#, Python, Clojure, Rust, Zig, Go and Gleam
-- [HackerRank](hackerrank/)
+Things I did to learn or to get assessed.
+
+- [coding-challenges](coding-challenges): Advent of Code, HackerRank and TestDome solutions
+- [home-assignments](home-assignments): take-home technical tests
+- [self-learning](self-learning): course work, such as Coursera
