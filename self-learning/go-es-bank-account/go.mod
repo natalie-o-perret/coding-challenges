@@ -2,4 +2,4 @@ module github.com/natalie-o-perret/go-es-bank-account
 
 go 1.27
 
-require github.com/natalie-o-perret/go-functionalish v1.9.0
+require github.com/natalie-o-perret/go-libs/functionalish v1.10.0

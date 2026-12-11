@@ -6,7 +6,7 @@ import (
 
 	"github.com/natalie-o-perret/go-es-bank-account/features/bank/app"
 	bank "github.com/natalie-o-perret/go-es-bank-account/features/bank/domain"
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 var testTime = time.Date(2026, 8, 11, 12, 0, 0, 0, time.UTC)

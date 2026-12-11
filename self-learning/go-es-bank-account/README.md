@@ -9,7 +9,7 @@ and a dependency-free browser UI.
 
 ## Run
 
-The project requires Go 1.27 or newer through [`go-functionalish`][library].
+The project requires Go 1.27 or newer through [`go-libs/functionalish`][library].
 Use the latest patched stable Go release:
 
 ```sh
@@ -56,7 +56,7 @@ The bank feature is split by responsibility:
 - `app/store.go` coordinates streams and the read model atomically.
 - `client/` contains the JSON API and embedded browser application.
 
-The application uses `go-functionalish` where the functional model benefits
+The application uses `go-libs/functionalish` where the functional model benefits
 from it:
 
 - `result.Result` for accepted or rejected decisions
@@ -146,6 +146,6 @@ Command body:
 The original project and kata were created by Amin Khansari and released under
 the MIT License. This port retains that copyright notice.
 
-[library]: https://github.com/natalie-o-perret/go-functionalish
+[library]: https://github.com/natalie-o-perret/go-libs/tree/main/functionalish
 [upstream]: https://github.com/akhansari/EsBankAccount
 [decider-article]: https://thinkbeforecoding.com/post/2021/12/17/functional-event-sourcing-decider

@@ -4,7 +4,7 @@ package domain
 import (
 	"time"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 // State is reconstructed entirely from an account's events.

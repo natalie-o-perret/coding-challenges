@@ -6,9 +6,9 @@ import (
 	"time"
 
 	bank "github.com/natalie-o-perret/go-es-bank-account/features/bank/domain"
-	"github.com/natalie-o-perret/go-functionalish/kv"
-	"github.com/natalie-o-perret/go-functionalish/result"
-	"github.com/natalie-o-perret/go-functionalish/slice"
+	"github.com/natalie-o-perret/go-libs/functionalish/kv"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/slice"
 )
 
 // Transaction is a signed ledger row with its resulting balance.

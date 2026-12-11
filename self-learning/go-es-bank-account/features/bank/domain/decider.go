@@ -1,9 +1,9 @@
 package domain
 
 import (
-	"github.com/natalie-o-perret/go-functionalish/result"
-	"github.com/natalie-o-perret/go-functionalish/seq"
-	"github.com/natalie-o-perret/go-functionalish/slice"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/seq"
+	"github.com/natalie-o-perret/go-libs/functionalish/slice"
 )
 
 // Evolve applies an event without validating history.

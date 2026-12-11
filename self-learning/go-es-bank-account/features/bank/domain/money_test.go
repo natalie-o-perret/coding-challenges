@@ -5,9 +5,9 @@ import (
 	"testing"
 
 	bank "github.com/natalie-o-perret/go-es-bank-account/features/bank/domain"
-	"github.com/natalie-o-perret/go-functionalish/kv"
-	"github.com/natalie-o-perret/go-functionalish/seq"
-	"github.com/natalie-o-perret/go-functionalish/slice"
+	"github.com/natalie-o-perret/go-libs/functionalish/kv"
+	"github.com/natalie-o-perret/go-libs/functionalish/seq"
+	"github.com/natalie-o-perret/go-libs/functionalish/slice"
 )
 
 func TestMoneyRoundTrip(t *testing.T) {
